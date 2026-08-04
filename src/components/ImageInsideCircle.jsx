@@ -1,7 +1,14 @@
-const ImageInsideCircle = ({size="",img=""}) =>{
-    return <div className="ImageInsideCircle w-25 h-25 flex justify-center text- items-center bg-blue-400 rounded-full">
-        {/* <img src=""/> */}
-        <h2 className="text-5xl">0</h2>
+const ImageInsideCircle = ({
+  size = 100,
+  imgSrc = "https://static.vecteezy.com/system/resources/previews/046/010/545/original/user-icon-simple-design-free-vector.jpg",
+}) => {
+  return (
+    <div
+      style={{ width: size, height: size }}
+      className="flex justify-center  items-center rounded-full overflow-hidden"
+    >
+      <img className="w-full h-full object-cover" src={imgSrc} alt="user" />
     </div>
-}
+  );
+};
 export default ImageInsideCircle;
