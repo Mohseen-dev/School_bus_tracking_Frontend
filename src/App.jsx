@@ -1,6 +1,7 @@
 import BottomBar from "./components/BottomBar";
 import PageNavBar from "./components/PageNavBar";
 import ConductorInfo from "./pages/Conductor/ProfilesPages/ConductorInfo";
+import ScannedStatusConfirm from "./pages/Conductor/ScannedStatusConfirm";
 import ScannedStudentInfo from "./pages/Conductor/ScannedStudentInfo";
 
 const App = () => {
@@ -12,8 +13,12 @@ const App = () => {
         {/* <ConductorInfo /> */}
       
       {/* //! Scanned student info page */}
-        <PageNavBar pageActiveHeading="Student Info" />
-        <ScannedStudentInfo/>
+        {/* <PageNavBar pageActiveHeading="Student Info" />
+        <ScannedStudentInfo/> */}
+
+
+        {/* //! Scanned student confirm page */}
+        <ScannedStatusConfirm/>
       </div>
       <BottomBar />
     </div>
