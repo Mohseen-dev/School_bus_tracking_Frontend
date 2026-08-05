@@ -1,6 +1,7 @@
 import BottomBar from "./components/BottomBar";
 import PageNavBar from "./components/PageNavBar";
 import ConductorInfo from "./pages/Conductor/ProfilesPages/ConductorInfo";
+import QrScanner from "./pages/Conductor/QrScanner";
 import ScannedStatusConfirm from "./pages/Conductor/ScannedStatusConfirm";
 import ScannedStudentInfo from "./pages/Conductor/ScannedStudentInfo";
 
@@ -18,7 +19,11 @@ const App = () => {
 
 
         {/* //! Scanned student confirm page */}
-        <ScannedStatusConfirm/>
+        {/* <ScannedStatusConfirm/> */}
+
+        {/* //! Qr Scanner page */}
+        <QrScanner/>
+        
       </div>
       <BottomBar />
     </div>

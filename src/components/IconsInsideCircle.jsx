@@ -2,7 +2,7 @@ import { FaArrowLeftLong } from "react-icons/fa6";
 
 const IconsInsideCircle = ({
   icon = <FaArrowLeftLong />,
-  iconSize = "22px",
+  iconSize = "30px",
   iconCircleBackgroundColor = "transparent",
   borderColor,
   isHover = false,
