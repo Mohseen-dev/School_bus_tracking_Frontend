@@ -1,5 +1,7 @@
 import { useState } from "react";
 import PageNavBar from "../../components/PageNavBar";
+import IconsInsideCircle from "../../components/IconsInsideCircle";
+import { GoArrowRight } from "react-icons/go";
 const QrScanner = () => {
   const [openManual, setOpenManual] = useState(false);
   const [rollNumberFocus, setRollNumberFocus] = useState(false);
@@ -12,6 +14,13 @@ const QrScanner = () => {
   const handleRollNumberFieldFocus = () => {
     setRollNumberFocus(true);
   };
+
+  const handleManualFormSubmit = (e) => {
+    e.preventDefault();
+    setRollNumber("");
+    setRollNumberFocus(false);
+    console.log(rollNumber);
+  };
   return (
     <div className="flex flex-col bg-green-500 h-auto ">
       <PageNavBar />
@@ -23,30 +32,37 @@ const QrScanner = () => {
         >
           Scan? Do Manually
         </h4>
-        <div
-          className={`relative bg-white w-full my-3 flex flex-col gap-2 justify-center items-center  ${openManual ? "block" : "invisible"}`}
-        >
-          <label
-            htmlFor="Qr"
-            className={`px-1.5 text-sm sm:text-base absolute ${rollNumberFocus ? "top-0  bg-white" : "top-5 sm:top-7 bg-transparent"} transition-all duration-300  translate-y-[-50%] left-[5%] font-semibold text-orange-400`}
+        <form action="" onSubmit={handleManualFormSubmit}>
+          <div
+            className={`relative bg-white w-full my-3 flex flex-col gap-2 justify-center items-center  ${openManual ? "block" : "invisible"}`}
           >
-            Roll Number
-          </label>
-          <input
-            onFocus={handleRollNumberFieldFocus}
-            onBlur={() => {
-              setRollNumber("");
-              setRollNumberFocus(false);
-            }}
-            onChange={(e) => setRollNumber(e.target.value)}
-            type="text"
-            //    placeholder="Roll Number"
-            name="Qr"
-            id="Qr"
-            value={rollNumber}
-            className="text-base text-orange-400 border border-orange-400 rounded-md px-7 py-2 sm:py-4 w-full  focus:outline-none  focus:ring-orange-400"
-          />
-        </div>
+            <label
+              htmlFor="Qr"
+              className={`px-1.5 text-sm sm:text-base absolute ${rollNumberFocus ? "top-0  bg-white" : "top-5 sm:top-7 bg-transparent"} transition-all duration-300  translate-y-[-50%] left-[5%] font-semibold text-orange-400`}
+            >
+              Roll Number
+            </label>
+            <input
+              required
+              onFocus={handleRollNumberFieldFocus}
+              onChange={(e) => setRollNumber(e.target.value)}
+              type="text"
+              name="Qr"
+              id="Qr"
+              value={rollNumber}
+              className="text-base text-orange-400 border border-orange-400 rounded-md px-7 py-2 sm:py-4 w-full  focus:outline-none  focus:ring-orange-400"
+            />
+            <div className="absolute right-3 ">
+              <button>
+                <IconsInsideCircle
+                  icon={<GoArrowRight color="black" />}
+                  borderColor="orange"
+                  iconCircleBackgroundColor="#ffa50069"
+                />
+              </button>
+            </div>
+          </div>
+        </form>
       </div>
     </div>
   );
