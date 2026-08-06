@@ -23,7 +23,7 @@ const QrScanner = () => {
   };
   return (
     <div className="flex flex-col bg-green-500 h-auto ">
-      <PageNavBar />
+      
       <div className="bg-red-0 w-[89%] h-screen absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col gap-2 justify-center items-center ">
         <div className="w-60 h-60 bg-blue-300 rounded-md sm:w-1/2 sm:h-1/2 "></div>
         <h4

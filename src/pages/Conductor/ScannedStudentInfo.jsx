@@ -5,10 +5,10 @@ import Divider from "../../components/Divider";
 import PageNavBar from "../../components/PageNavBar";
 
 const ScannedStudentInfo = () =>{
-    return <div className="scannedStudentInfoDiv bg-refdd-500">
-        <DateCard/>
+    return <div className="scannedStudentInfoDiv bg-red-50 mt-6">
+        <DateCard success={false} statusHeading="Not Boarded"/>
         <BasicInfoUniverse/>
-        <Divider/>
+        <Divider divierHeading="Bus"/>
         <AllHeroQuickInfoCard/>
         <div>
             <button className="bg-[#229059] w-full text-white font-semibold my-4 border border-green-700 py-3 rounded-md">Boarded</button>

@@ -1,5 +1,6 @@
 import BottomBar from "./components/BottomBar";
 import PageNavBar from "./components/PageNavBar";
+import BusStatusNotStart from "./pages/Conductor/BusStatusNotStart";
 import ConductorInfo from "./pages/Conductor/ProfilesPages/ConductorInfo";
 import QrScanner from "./pages/Conductor/QrScanner";
 import ScannedStatusConfirm from "./pages/Conductor/ScannedStatusConfirm";
@@ -16,13 +17,20 @@ const App = () => {
       {/* //! Scanned student info page */}
         {/* <PageNavBar pageActiveHeading="Student Info" />
         <ScannedStudentInfo/> */}
+      
 
 
         {/* //! Scanned student confirm page */}
-        {/* <ScannedStatusConfirm/> */}
+        {/* <PageNavBar pageActiveHeading="Status" />
+        <ScannedStatusConfirm/> */}
 
         {/* //! Qr Scanner page */}
-        <QrScanner/>
+        {/* <PageNavBar pageActiveHeading="Scan Student" />
+        <QrScanner/> */}
+
+        {/* //! Bus status page when bus not started yet */}
+        <PageNavBar pageActiveHeading="Bus Status" />
+        <BusStatusNotStart/>
         
       </div>
       <BottomBar />
