@@ -5,7 +5,7 @@ const ImageInsideCircle = ({
   return (
     <div
       style={{ width: size, height: size }}
-      className="flex justify-center  items-center rounded-full overflow-hidden"
+      className="flex justify-center  items-center rounded-full border overflow-hidden"
     >
       <img className="w-full h-full object-cover" src={imgSrc} alt="user" />
     </div>
