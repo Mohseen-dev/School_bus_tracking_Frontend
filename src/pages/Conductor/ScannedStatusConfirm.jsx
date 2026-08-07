@@ -17,7 +17,7 @@ const ScannedStatusConfirm = () => {
         <IconsInsideCircle
           icon={<FaCheck color="white" size={25} />}
           iconSize="40px"
-          iconCircleBackgroundColor="00882fc2"
+          iconCircleBackgroundColor="#00882fc2"
           borderColor="white"
         />
         <h4 className="py-5 text-2xl text-white font-semibold text-nowrap ">
