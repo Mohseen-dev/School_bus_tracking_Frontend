@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import QuickHomeOverview from '../../components/QuickHomeOverview'
 
 const Driver_Home = () => {
-    const[busStarted,setBusStarted] = useState(false);
+    const[busStarted,setBusStarted] = useState(true);
   return (
     <div className='bg-red-e500 relative '>
     <div className="BusLocationOnMapDiv bg-green-r400 text-center flex justify-center items-center h-[calc(100vh-6.5rem)] ">
