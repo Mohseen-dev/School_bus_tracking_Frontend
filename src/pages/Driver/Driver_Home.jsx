@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import QuickHomeOverview from '../../components/QuickHomeOverview'
 
-const BusLocationOnMap = () => {
+const Driver_Home = () => {
     const[busStarted,setBusStarted] = useState(false);
   return (
     <div className='bg-red-e500 relative '>
@@ -16,4 +16,4 @@ const BusLocationOnMap = () => {
   )
 }
 
-export default BusLocationOnMap
+export default Driver_Home
