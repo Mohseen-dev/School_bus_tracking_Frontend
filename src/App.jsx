@@ -13,7 +13,6 @@ const App = () => {
     <div className="relative w-full max-w-300 min-h-screen mx-auto bg-ambedfr-300 mb-15 ">
       <div className="p-2">
 
-        {/* home page  */}
         <PageNavBar pageActiveHeading="Khan Driver"/>
         <Driver_Home />
       </div>
